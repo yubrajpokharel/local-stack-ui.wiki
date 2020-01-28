@@ -5,9 +5,12 @@ Welcome to the local-stack-ui wiki!
 * Create/Delete Queues
 * Subscribe queues to the topics
 * View Subscriptions
+* View Internal Messages in the queue
+* Create/View/Delete S3 buckets
+* Upload/View/Delete internal contents of the buckets
 
 **Screenshots**
 
-![](https://github.com/yubrajpokharel/local-stack-ui/blob/master/pictures/HomePage.png)
 
-![](https://github.com/yubrajpokharel/local-stack-ui/blob/master/pictures/TopicHomePage.png)
+ 
+
